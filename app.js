@@ -3,9 +3,9 @@ const CONFIG = {
   borrador: false,
   wa: "5492612051061",          // WhatsApp de AF
   ig: "aestheticfitnessmendoza",
-  direccion: "Martínez de Rosas 755",
+  direccion: "Martínez de Rozas 755",
   email: "aestheticfitnessmendoza@gmail.com",
-  mapa: "https://www.google.com/maps/search/?api=1&query=Martinez+de+Rosas+755+Mendoza",
+  mapa: "https://www.google.com/maps/search/?api=1&query=Martinez+de+Rozas+755+Mendoza",
   horarios: "Lunes a Viernes de 8 a 21 hs|Sábados de 9 a 13 hs",
   heroVideo: "media/sesion.mp4",   // video vertical corto
   heroPoster: "media/sesion.jpg",
