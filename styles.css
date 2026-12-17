@@ -287,3 +287,5 @@ main>section>.wrap{position:relative;z-index:1}
 .salebar b{font-style:italic;font-weight:800;font-size:20px;letter-spacing:.5px}
 .salebar em{font-style:normal;font-weight:600;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px}
 .salebar:hover em{background:rgba(255,255,255,.3)}
+/* En celular, que el botón flotante de WhatsApp no tape el pie */
+@media (max-width:860px){footer{padding-bottom:96px}}
