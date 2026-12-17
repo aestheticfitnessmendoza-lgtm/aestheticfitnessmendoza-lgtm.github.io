@@ -289,3 +289,7 @@ main>section>.wrap{position:relative;z-index:1}
 .salebar:hover em{background:rgba(255,255,255,.3)}
 /* En celular, que el botón flotante de WhatsApp no tape el pie */
 @media (max-width:860px){footer{padding-bottom:96px}}
+
+/* 2027 SALE: franja fija arriba, solo en celular (el menú está oculto) */
+.salestrip{display:none}
+@media (max-width:860px){.salestrip{display:block;text-align:center;text-decoration:none;color:#fff;background:linear-gradient(120deg,#0c3a6b,#2f86d6);font-size:13px;font-weight:600;padding:7px 12px}.salestrip b{font-style:italic;font-weight:800;margin-right:4px}}
