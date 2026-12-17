@@ -279,3 +279,11 @@ main>section>.wrap{position:relative;z-index:1}
 .card .thumb.fill{display:grid;place-items:center;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 55%,#fff));color:#fff;font-family:var(--f-display);font-size:30px;text-align:center;padding:12px}
 .where p,.where a{overflow-wrap:anywhere}.where .btn{overflow-wrap:normal}
 .livetag[hidden]{display:none}
+
+/* 2027 SALE: enlace del menú y franja del inicio */
+.links a.salel{background:#0c3a6b;color:#fff;padding:5px 14px;border-radius:999px;font-weight:600}
+.links a.salel:hover{background:#2f86d6;color:#fff;box-shadow:none}
+.salebar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px;margin:18px auto;max-width:1160px;padding:14px 20px;border-radius:16px;background:linear-gradient(120deg,#0c3a6b,#2f86d6);color:#fff;text-decoration:none;text-align:center}
+.salebar b{font-style:italic;font-weight:800;font-size:20px;letter-spacing:.5px}
+.salebar em{font-style:normal;font-weight:600;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:999px}
+.salebar:hover em{background:rgba(255,255,255,.3)}
